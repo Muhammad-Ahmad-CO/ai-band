@@ -85,3 +85,5 @@ Screenshots go to `tests/output/`, which git ignores. To use a different Chromiu
 ## Credits
 
 Built with the Web Audio API and Canvas, with the help of **Kiro AI**.
+
+Live: https://muhammad-ahmad-co.github.io/ai-band/
