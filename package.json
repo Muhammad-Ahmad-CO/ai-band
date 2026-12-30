@@ -1,0 +1,13 @@
+{
+  "name": "ai-band",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/unit.mjs && node tests/contrast.mjs && node tests/browser.mjs && node tests/audit.mjs",
+    "test:unit": "node tests/unit.mjs",
+    "test:contrast": "node tests/contrast.mjs",
+    "test:browser": "node tests/browser.mjs",
+    "test:audit": "node tests/audit.mjs",
+    "serve": "python3 -m http.server 8080"
+  }
+}
